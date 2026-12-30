@@ -30,8 +30,8 @@ def load_ascii():
 HOST_USER, HOST_HOST = "vitorluzz", "github"
 
 INFO = [
-    ("kv",  ["Role"],                      "AI Engineer & Solutions Architect"),
-    ("kv",  ["Company"],                   "Stefanini Consulting"),
+    ("kv",  ["Role"],                      "AI Developer"),
+    ("kv",  ["Company"],                   "BTG Pactual"),
     ("kv",  ["Education"],                 "B.Tech Systems Analysis & Dev (2026)"),
     ("kv",  ["Location"],                  "São Paulo, Brazil"),
     ("kv",  ["OS"],                        "Linux · WSL2 · macOS"),
